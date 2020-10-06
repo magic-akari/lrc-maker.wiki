@@ -1,6 +1,6 @@
 <p align="center">
     <a href="https://lrc-maker.github.io">
-        <img src="../raw/master/manifest/favicons/apple-touch-icon.png" alt="lrc maker" />
+        <img src="../raw/master/assets/favicons/apple-touch-icon.png" alt="lrc maker" />
     </a>
 </p>
 
